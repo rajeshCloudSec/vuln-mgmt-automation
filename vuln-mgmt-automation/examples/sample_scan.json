@@ -1,0 +1,16 @@
+{
+  "vulnerabilities": [
+    {
+      "id": "VULN-2025-0001",
+      "title": "Outdated OpenSSL",
+      "cvss": 9.1,
+      "asset": "web-01"
+    },
+    {
+      "id": "VULN-2025-0002",
+      "title": "Weak TLS Cipher",
+      "cvss": 5.4,
+      "asset": "lb-01"
+    }
+  ]
+}
